@@ -3,8 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#4285F4">
+    <meta name="color-scheme" content="light dark">
     <title>Senthilkumar Mariyappan — UX Research | Google</title>
     <link rel="canonical" href="https://sksenthilmk11.github.io/">
+    <link rel="icon" href="favicon.ico" sizes="32x32">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <meta name="description" content="Senthilkumar Mariyappan — User Experience Researcher at Google, specializing in Cloud Computing, developer experience, and distributed systems usability.">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Senthilkumar Mariyappan — UX Research | Google">
@@ -15,14 +20,36 @@
     <meta name="twitter:title" content="Senthilkumar Mariyappan — UX Research | Google">
     <meta name="twitter:description" content="User Experience Researcher at Google working across Cloud Computing, developer experience, and distributed systems usability.">
     <meta name="twitter:image" content="https://sksenthilmk11.github.io/assets/senthilkumar-mariyappan-profile.png">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Senthilkumar Mariyappan",
+      "alternateName": ["S. Mariyappan", "Senthil Mariyappan"],
+      "jobTitle": "User Experience Researcher",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Google"
+      },
+      "email": "mailto:icf-eng@google.com",
+      "url": "https://sksenthilmk11.github.io/",
+      "image": "https://sksenthilmk11.github.io/assets/senthilkumar-mariyappan-profile.png",
+      "sameAs": [
+        "https://www.linkedin.com/in/senthilkumar-mariyappan-b4888525b",
+        "https://me.developers.google.com/u/104543218690168746259",
+        "https://x.com/sksenthilmk11",
+        "https://www.youtube.com/@senthilkumar-ws7je"
+      ]
+    }
+    </script>
     <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
     <!-- Google Fonts: Inter & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <!-- Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
     <script>
         // Safely configure Tailwind CSS once available, and apply font family defaults
         function configureTailwind() {
@@ -52,7 +79,10 @@
         window.addEventListener('DOMContentLoaded', configureTailwind);
     </script>
 </head>
-<body style="font-family: 'Inter', sans-serif;" class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 antialiased selection:bg-[#4285F4]/20 selection:text-[#4285F4] transition-colors duration-200">
+<body id="top" style="font-family: 'Inter', sans-serif;" class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 antialiased selection:bg-[#4285F4]/20 selection:text-[#4285F4] transition-colors duration-200">
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-slate-900 focus:shadow-lg">
+        Skip to main content
+    </a>
 
     <!-- Top Subtle Google-inspired Spectrum Bar -->
     <div class="h-1 w-full bg-gradient-to-r from-[#4285F4] via-[#EA4335] via-[#FBBC05] to-[#34A853]"></div>
@@ -61,7 +91,7 @@
     <header class="sticky top-0 z-40 w-full backdrop-blur-md bg-slate-50/85 dark:bg-slate-950/85 border-b border-slate-200/80 dark:border-slate-800/80">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
             <!-- Brand / Monogram -->
-            <a href="#" class="flex items-center gap-2.5 group">
+            <a href="#top" class="flex items-center gap-2.5 group" aria-label="Senthilkumar Mariyappan — back to top">
                 <span class="w-8 h-8 rounded-lg bg-slate-900 dark:bg-white text-white dark:text-slate-900 flex items-center justify-center font-semibold text-sm tracking-tight group-hover:bg-[#4285F4] dark:group-hover:bg-[#4285F4] dark:group-hover:text-white transition-colors">
                     SM
                 </span>
@@ -84,7 +114,7 @@
                     <i data-lucide="download" class="w-3.5 h-3.5 text-[#4285F4]"></i>
                     <span>Download HTML</span>
                 </button>
-                <button id="theme-toggle" aria-label="Toggle Dark Mode" class="p-2.5 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-200/70 dark:hover:bg-slate-800 transition-colors">
+                <button id="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false" class="p-2.5 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-200/70 dark:hover:bg-slate-800 transition-colors">
                     <i data-lucide="moon" class="w-4 h-4 hidden dark:block"></i>
                     <i data-lucide="sun" class="w-4 h-4 block dark:hidden"></i>
                 </button>
@@ -92,7 +122,7 @@
                     <i data-lucide="mail" class="w-3.5 h-3.5"></i>
                     <span>Contact</span>
                 </a>
-                <button id="mobile-menu-btn" aria-label="Open Navigation Menu" class="md:hidden p-2.5 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-200/70 dark:hover:bg-slate-800 transition-colors">
+                <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-controls="mobile-menu" aria-expanded="false" class="md:hidden p-2.5 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-200/70 dark:hover:bg-slate-800 transition-colors">
                     <i data-lucide="menu" class="w-5 h-5"></i>
                 </button>
             </div>
@@ -108,7 +138,7 @@
     </header>
 
     <!-- Main Content Container -->
-    <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 space-y-20">
+    <main id="main-content" class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 space-y-20">
 
         <!-- Hero Section -->
         <section id="about" class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
@@ -122,6 +152,7 @@
                             class="w-full h-full object-cover object-[68%_28%]"
                             width="1229"
                             height="768"
+                            decoding="async"
                         >
                     </div>
                 </div>
@@ -459,19 +490,19 @@
             <div class="flex items-center gap-4">
                 <a href="mailto:icf-eng@google.com" class="hover:text-[#4285F4] transition-colors font-mono">icf-eng@google.com</a>
                 <span>·</span>
-                <a href="#" class="hover:text-slate-900 dark:hover:text-white transition-colors">Back to top ↑</a>
+                <a href="#top" class="hover:text-slate-900 dark:hover:text-white transition-colors">Back to top ↑</a>
             </div>
         </div>
     </footer>
 
     <!-- Modal for Abstract & BibTeX -->
-    <div id="pub-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-xs">
+    <div id="pub-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-xs" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-abstract">
         <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-xl w-full p-6 shadow-xl space-y-4">
             <div class="flex items-start justify-between gap-4">
                 <h3 id="modal-title" class="text-base sm:text-lg font-semibold text-slate-900 dark:text-white">
                     Publication Details
                 </h3>
-                <button type="button" onclick="closeModal()" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">
+                <button type="button" onclick="closeModal()" aria-label="Close publication details" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">
                     <i data-lucide="x" class="w-4 h-4"></i>
                 </button>
             </div>
@@ -509,13 +540,25 @@
         // Theme Toggle Logic
         const htmlEl = document.documentElement;
         const themeToggleBtn = document.getElementById('theme-toggle');
-        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        let savedTheme = null;
+        try {
+            savedTheme = localStorage.getItem('theme');
+        } catch (error) {
+            savedTheme = null;
+        }
+        if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
             htmlEl.classList.add('dark');
         }
 
+        themeToggleBtn.setAttribute('aria-pressed', htmlEl.classList.contains('dark') ? 'true' : 'false');
         themeToggleBtn.addEventListener('click', () => {
             htmlEl.classList.toggle('dark');
-            localStorage.setItem('theme', htmlEl.classList.contains('dark') ? 'dark' : 'light');
+            try {
+                localStorage.setItem('theme', htmlEl.classList.contains('dark') ? 'dark' : 'light');
+            } catch (error) {
+                // Theme still works for this page when storage is unavailable.
+            }
+            themeToggleBtn.setAttribute('aria-pressed', htmlEl.classList.contains('dark') ? 'true' : 'false');
         });
 
         // Mobile Navigation Toggle
@@ -523,11 +566,17 @@
         const mobileMenu = document.getElementById('mobile-menu');
         mobileMenuBtn.addEventListener('click', () => {
             mobileMenu.classList.toggle('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', mobileMenu.classList.contains('hidden') ? 'false' : 'true');
+            mobileMenuBtn.setAttribute('aria-label', mobileMenu.classList.contains('hidden') ? 'Open navigation menu' : 'Close navigation menu');
         });
 
         // Close mobile menu on link click
         mobileMenu.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                mobileMenuBtn.setAttribute('aria-expanded', 'false');
+                mobileMenuBtn.setAttribute('aria-label', 'Open navigation menu');
+            });
         });
 
         // Toggle Alternate Name Display
@@ -633,21 +682,33 @@
         const modalTitle = document.getElementById('modal-title');
         const modalAbstract = document.getElementById('modal-abstract');
         const modalBibtex = document.getElementById('modal-bibtex');
+        let modalTrigger = null;
 
         function openModal(pubId) {
             const data = publicationsData[pubId];
             if (!data) return;
+            modalTrigger = document.activeElement;
             modalTitle.textContent = data.title;
             modalAbstract.textContent = data.abstract;
             modalBibtex.textContent = data.bibtex;
             modal.classList.remove('hidden');
             modal.classList.add('flex');
+            modal.querySelector('button').focus();
         }
 
         function closeModal() {
             modal.classList.add('hidden');
             modal.classList.remove('flex');
+            if (modalTrigger && typeof modalTrigger.focus === 'function') {
+                modalTrigger.focus();
+            }
         }
+
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && !modal.classList.contains('hidden')) {
+                closeModal();
+            }
+        });
 
         // Close modal when clicking outside dialog
         modal.addEventListener('click', (e) => {
