@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sksenthilmk11.github.io/sitemap.xml
+Sitemap: https://sksenthilmk11.github.io/senthilkumar-mariyappan.github.io/sitemap.xml
