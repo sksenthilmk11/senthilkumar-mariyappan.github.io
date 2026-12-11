@@ -28,10 +28,28 @@ jobs:
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
+      - name: Validate static site
+        shell: bash
+        run: |
+          test -f index.html
+          test -f 404.html
+          test -f robots.txt
+          test -f sitemap.xml
+          test -f favicon.svg
+          test -f assets/senthilkumar-mariyappan-profile.png
+
+      - name: Prepare deployment files
+        shell: bash
+        run: |
+          mkdir -p dist/assets
+          cp index.html 404.html robots.txt sitemap.xml .nojekyll favicon.ico favicon.svg dist/
+          cp senthilkumar_mariyappan_academic_ux_research_homepage.html dist/
+          cp assets/senthilkumar-mariyappan-profile.png dist/assets/
+
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: dist
 
       - name: Deploy to GitHub Pages
         id: deployment
